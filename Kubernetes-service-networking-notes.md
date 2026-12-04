@@ -1,4 +1,4 @@
- Services & Networking: Complete Guide & Hands-on Notes
+Kubernetes Services & Networking: Complete Guide & Hands-on Notes
 
 ## 1. Kubernetes Networking Basics (Pod-to-Pod)
 
